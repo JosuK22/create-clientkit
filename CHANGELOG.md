@@ -918,3 +918,43 @@ that selects none of them is unchanged apart from one comment in
 - Internally, stack validation now gathers every invalid or incompatible
   choice instead of stopping at the first one. The CLI still reports the first
   problem, with the same message and hint as before.
+
+## 1.9.1 — 2026-12-10
+
+A security update to the versions every generated project installs. The CLI
+itself is unchanged; projects generated before this release keep their old
+pins until you update them.
+
+### Security
+
+- **Next.js 16.3.5 → 16.5.1.** 16.3.5 is affected by several critical and high
+  advisories, including remote code execution in the image optimisation API,
+  `next/og` and `use cache`, and cache poisoning on SSG and ISR pages. Fixed
+  from 16.4.5.
+- **Vite 8.3.0 → 8.4.2.** Fixes dev-server advisories, including files outside
+  `server.fs.allow` being served and command injection through
+  `launch-editor`.
+- **React Router 7.18.3 → 7.18.7.** Fixes cross-site scripting, prototype
+  pollution and an SSR denial-of-service advisory.
+- **Astro 7.3.2 → 7.3.8.** Fixes CSS injection in View Transitions. Astro is
+  held on 7.3.x because every 7.4 release raises Astro's Node floor to 22.22
+  or 22.23.4, and raising the generated site's Node floor is a major change.
+  Two moderate Astro advisories remain open on 7.3.8; neither applies to the
+  generated site, which builds statically without `@astrojs/node` and uses no
+  dynamic tag name with untrusted attributes.
+
+### Changed
+
+- Patch and minor updates: React and React DOM 19.3.1, `@types/react`
+  19.3.3, `@vitejs/plugin-react` 6.3.1, Tailwind CSS, `@tailwindcss/vite` and
+  `@tailwindcss/postcss` 4.3.5, Bootstrap 5.3.9, MUI and
+  `@mui/material-nextjs` 9.6.0, Chakra UI 3.38.0, `@astrojs/sitemap` 3.7.7 and
+  `@astrojs/check` 0.9.12.
+- TypeScript stays on 5.9.3 (Astro's tooling does not support TypeScript 7
+  yet) and `@types/node` stays on 22.x, matching the Node versions the
+  templates target.
+
+### Updating an existing project
+
+Change the pinned versions in your project's `package.json` to the ones above
+and reinstall. Next.js projects should do this first.
