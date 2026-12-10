@@ -287,7 +287,7 @@ describe('contributions', () => {
     const bootstrap = deps.filter((d) => d.name === 'bootstrap');
     expect(bootstrap).toHaveLength(1);
     expect(bootstrap[0]?.owner).toBe('styling:bootstrap');
-    expect(bootstrap[0]?.version).toBe('5.3.8');
+    expect(bootstrap[0]?.version).toBe('5.3.9');
     expect(bootstrap[0]?.kind).toBe('prod');
     expect(bootstrap[0]?.reason.length).toBeGreaterThan(0);
   });

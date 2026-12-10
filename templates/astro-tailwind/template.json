@@ -4,7 +4,7 @@
   "description": "Professional client website foundation",
   "version": "0.1.0",
   "framework": "astro",
-  "frameworkVersion": "7.3.2",
+  "frameworkVersion": "7.3.8",
   "minNode": ">=22.12.0",
   "supportedModes": ["coming-soon", "full"],
   "defaults": {

@@ -540,7 +540,7 @@ describe('plan-level validation', () => {
         ['framework-version', 'full'],
       ]);
       expect(react?.errors[0]?.message).toBe(
-        'Template "react-vite" records frameworkVersion 18.0.0, but its plan installs react@19.3.0.',
+        'Template "react-vite" records frameworkVersion 18.0.0, but its plan installs react@19.3.1.',
       );
     },
   );

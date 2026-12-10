@@ -238,21 +238,21 @@ export function createAstroAdapter(templateRoot: string): FrameworkAdapter {
         dependencies: [
           {
             name: 'astro',
-            version: '7.3.2',
+            version: '7.3.8',
             kind: 'prod',
             owner: OWNER,
             reason: 'the framework itself',
           },
           {
             name: '@astrojs/sitemap',
-            version: '3.7.4',
+            version: '3.7.7',
             kind: 'prod',
             owner: OWNER,
             reason: 'generates the sitemap when a production URL is configured',
           },
           {
             name: '@astrojs/check',
-            version: '0.9.10',
+            version: '0.9.12',
             kind: 'dev',
             owner: OWNER,
             reason: 'type-checks .astro files for `npm run check`',

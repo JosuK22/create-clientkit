@@ -312,8 +312,8 @@ describe('conditional metadata', () => {
 describe('generated package', () => {
   it('pins the sitemap integration and keeps the runtime lean', () => {
     const pkg = JSON.parse(read('coming-soon', 'package.json'));
-    expect(pkg.dependencies['@astrojs/sitemap']).toBe('3.7.4');
-    expect(pkg.dependencies['astro']).toBe('7.3.2');
+    expect(pkg.dependencies['@astrojs/sitemap']).toBe('3.7.7');
+    expect(pkg.dependencies['astro']).toBe('7.3.8');
     expect(Object.keys(pkg.dependencies).sort()).toEqual(['@astrojs/sitemap', 'astro']);
     expect(pkg.scripts.check).toBe('astro check');
     expect(pkg.scripts.build).toBe('astro build');
@@ -321,9 +321,9 @@ describe('generated package', () => {
 
   it('keeps the M3 pins untouched', () => {
     const pkg = JSON.parse(read('coming-soon', 'package.json'));
-    expect(pkg.devDependencies.tailwindcss).toBe('4.3.3');
-    expect(pkg.devDependencies['@tailwindcss/vite']).toBe('4.3.3');
+    expect(pkg.devDependencies.tailwindcss).toBe('4.3.5');
+    expect(pkg.devDependencies['@tailwindcss/vite']).toBe('4.3.5');
     expect(pkg.devDependencies.typescript).toBe('5.9.3');
-    expect(pkg.devDependencies['@astrojs/check']).toBe('0.9.10');
+    expect(pkg.devDependencies['@astrojs/check']).toBe('0.9.12');
   });
 });

@@ -37,7 +37,7 @@ origin  cli
     "id": "nextjs",
     "version": "0.1.0",
     "framework": "nextjs",
-    "frameworkVersion": "16.3.5"
+    "frameworkVersion": "16.5.1"
   },
   "stack": {
     "framework": "nextjs",
@@ -584,15 +584,15 @@ origin  base + modes/full
   "dependencies": {
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
-    "@mui/material": "9.4.0",
-    "@mui/material-nextjs": "9.4.0",
-    "next": "16.3.5",
-    "react": "19.3.0",
-    "react-dom": "19.3.0"
+    "@mui/material": "9.6.0",
+    "@mui/material-nextjs": "9.6.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@types/node": "22.20.3",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "typescript": "5.9.3"
   }
 }

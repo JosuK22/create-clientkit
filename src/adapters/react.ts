@@ -269,14 +269,14 @@ export function createReactAdapter(templateRoot: string): FrameworkAdapter {
         dependencies: [
           {
             name: 'react',
-            version: '19.3.0',
+            version: '19.3.1',
             kind: 'prod',
             owner: OWNER,
             reason: 'the framework itself',
           },
           {
             name: 'react-dom',
-            version: '19.3.0',
+            version: '19.3.1',
             kind: 'prod',
             owner: OWNER,
             reason: 'renders React into the DOM',
@@ -286,14 +286,14 @@ export function createReactAdapter(templateRoot: string): FrameworkAdapter {
             // Swap React for Vue under the same bundler and this package leaves
             // while @vitejs/plugin-vue arrives, so it tracks the framework.
             name: '@vitejs/plugin-react',
-            version: '6.1.1',
+            version: '6.3.1',
             kind: 'dev',
             owner: OWNER,
             reason: 'the Vite plugin that compiles React',
           },
           {
             name: '@types/react',
-            version: '19.3.0',
+            version: '19.3.3',
             kind: 'dev',
             owner: OWNER,
             reason: 'React types',
@@ -356,7 +356,7 @@ export const REACT_TEMPLATE_MANIFEST: TemplateManifest = {
   description: 'Professional React client website foundation',
   version: '0.1.0',
   framework: 'react',
-  frameworkVersion: '19.3.0',
+  frameworkVersion: '19.3.1',
   minNode: '>=20.19.0',
   supportedModes: ['coming-soon', 'full'],
   defaults: { mode: 'coming-soon', locale: 'en' },

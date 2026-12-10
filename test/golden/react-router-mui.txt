@@ -44,7 +44,7 @@ origin  cli
     "id": "react-vite",
     "version": "0.1.0",
     "framework": "react",
-    "frameworkVersion": "19.3.0"
+    "frameworkVersion": "19.3.1"
   },
   "stack": {
     "framework": "react",
@@ -143,19 +143,19 @@ origin  base + modes/full
   "dependencies": {
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
-    "@mui/material": "9.4.0",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
-    "react-router-dom": "7.18.3"
+    "@mui/material": "9.6.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router-dom": "7.18.7"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "4.3.3",
-    "@types/react": "19.3.0",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.1",
-    "tailwindcss": "4.3.3",
+    "@vitejs/plugin-react": "6.3.1",
+    "tailwindcss": "4.3.5",
     "typescript": "5.9.3",
-    "vite": "8.3.0"
+    "vite": "8.4.2"
   }
 }
 

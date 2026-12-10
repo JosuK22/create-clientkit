@@ -183,7 +183,7 @@ export function createReactRouterAdapter(templatesRoot: string): Adapter {
         dependencies: [
           {
             name: 'react-router-dom',
-            version: '7.18.3',
+            version: '7.18.7',
             // A production dependency: its components are in the shipped bundle.
             kind: 'prod',
             owner: OWNER,

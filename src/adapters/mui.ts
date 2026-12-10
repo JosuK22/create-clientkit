@@ -157,7 +157,7 @@ export function createMuiAdapter(templatesRoot: string): Adapter {
         dependencies: [
           {
             name: '@mui/material',
-            version: '9.4.0',
+            version: '9.6.0',
             kind: 'prod',
             owner: OWNER,
             reason: 'the component library itself; its components ship in the bundle',
@@ -198,7 +198,7 @@ export function createMuiAdapter(templatesRoot: string): Adapter {
             ? [
                 {
                   name: '@mui/material-nextjs',
-                  version: '9.4.0',
+                  version: '9.6.0',
                   kind: 'prod' as const,
                   owner: OWNER,
                   reason: 'flushes styles generated during a server render into the document head',

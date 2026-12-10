@@ -181,8 +181,8 @@ describe('each adapter owns its own half', () => {
 
   it('pins Tailwind at one version across the plugin and the package', () => {
     const { devDependencies } = pkg(tw());
-    expect(devDependencies['tailwindcss']).toBe('4.3.3');
-    expect(devDependencies['@tailwindcss/postcss']).toBe('4.3.3');
+    expect(devDependencies['tailwindcss']).toBe('4.3.5');
+    expect(devDependencies['@tailwindcss/postcss']).toBe('4.3.5');
   });
 
   it('keeps the scripts the framework owns', () => {

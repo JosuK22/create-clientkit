@@ -42,7 +42,7 @@ origin  cli
     "id": "astro-tailwind",
     "version": "0.1.0",
     "framework": "astro",
-    "frameworkVersion": "7.3.2"
+    "frameworkVersion": "7.3.8"
   },
   "stack": {
     "framework": "astro",
@@ -165,13 +165,13 @@ origin  base + modes/coming-soon
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/sitemap": "3.7.4",
-    "astro": "7.3.2"
+    "@astrojs/sitemap": "3.7.7",
+    "astro": "7.3.8"
   },
   "devDependencies": {
-    "@astrojs/check": "0.9.10",
-    "@tailwindcss/vite": "4.3.3",
-    "tailwindcss": "4.3.3",
+    "@astrojs/check": "0.9.12",
+    "@tailwindcss/vite": "4.3.5",
+    "tailwindcss": "4.3.5",
     "typescript": "5.9.3"
   }
 }

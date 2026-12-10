@@ -92,7 +92,7 @@ export function createBootstrapAdapter(templatesRoot: string): Adapter {
         dependencies: [
           {
             name: 'bootstrap',
-            version: '5.3.8',
+            version: '5.3.9',
             // A production dependency: its CSS is imported by application
             // source and ends up in the shipped bundle.
             kind: 'prod',

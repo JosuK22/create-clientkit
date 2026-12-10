@@ -59,7 +59,7 @@ export function createViteAdapter(): Adapter {
         dependencies: [
           {
             name: 'vite',
-            version: '8.3.0',
+            version: '8.4.2',
             kind: 'dev',
             owner: OWNER,
             reason: 'the build tool',

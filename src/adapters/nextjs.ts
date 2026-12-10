@@ -356,21 +356,21 @@ export function createNextjsAdapter(templateRoot: string): FrameworkAdapter {
         dependencies: [
           {
             name: 'next',
-            version: '16.3.5',
+            version: '16.5.1',
             kind: 'prod',
             owner: OWNER,
             reason: 'the framework itself',
           },
           {
             name: 'react',
-            version: '19.3.0',
+            version: '19.3.1',
             kind: 'prod',
             owner: OWNER,
             reason: 'the runtime Next renders with',
           },
           {
             name: 'react-dom',
-            version: '19.3.0',
+            version: '19.3.1',
             kind: 'prod',
             owner: OWNER,
             reason: 'renders React on the server and hydrates it in the browser',
@@ -384,7 +384,7 @@ export function createNextjsAdapter(templateRoot: string): FrameworkAdapter {
           },
           {
             name: '@types/react',
-            version: '19.3.0',
+            version: '19.3.3',
             kind: 'dev',
             owner: OWNER,
             reason: 'React types',
@@ -472,7 +472,7 @@ export const NEXTJS_TEMPLATE_MANIFEST: TemplateManifest = {
   description: 'Professional Next.js client website foundation',
   version: '0.1.0',
   framework: 'nextjs',
-  frameworkVersion: '16.3.5',
+  frameworkVersion: '16.5.1',
   minNode: '>=20.9.0',
   supportedModes: ['coming-soon', 'full'],
   defaults: { mode: 'coming-soon', locale: 'en' },

@@ -200,11 +200,11 @@ ok('no install-time lifecycle scripts');
 // no longer evidence of what a user installs.
 const generatedPkg = generatedPackage(ASTRO_GOLDEN);
 
-const EXPECTED_RUNTIME = { '@astrojs/sitemap': '3.7.4', astro: '7.3.2' };
+const EXPECTED_RUNTIME = { '@astrojs/sitemap': '3.7.7', astro: '7.3.8' };
 const EXPECTED_DEV = {
-  '@astrojs/check': '0.9.10',
-  '@tailwindcss/vite': '4.3.3',
-  tailwindcss: '4.3.3',
+  '@astrojs/check': '0.9.12',
+  '@tailwindcss/vite': '4.3.5',
+  tailwindcss: '4.3.5',
   typescript: '5.9.3',
 };
 

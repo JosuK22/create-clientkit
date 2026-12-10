@@ -243,7 +243,7 @@ describe('dependencies', () => {
 
   it('installs Chakra and its required Emotion peer, pinned exactly', () => {
     const installed = dependenciesOf(reactManifest());
-    expect(installed['@chakra-ui/react']).toBe('3.37.0');
+    expect(installed['@chakra-ui/react']).toBe('3.38.0');
     expect(installed['@emotion/react']).toBe('11.14.0');
     for (const version of Object.values(installed)) expect(version).toMatch(/^\d+\.\d+\.\d+$/);
   });

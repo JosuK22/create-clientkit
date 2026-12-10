@@ -315,7 +315,7 @@ describe('Next + MUI composes through the generic pipeline', () => {
     const next = JSON.parse(fileAt(nextManifest(), 'package.json')) as {
       dependencies: Record<string, string>;
     };
-    expect(next.dependencies['@mui/material-nextjs']).toBe('9.4.0');
+    expect(next.dependencies['@mui/material-nextjs']).toBe('9.6.0');
 
     const react = JSON.parse(fileAt(reactManifest(), 'package.json')) as {
       dependencies: Record<string, string>;

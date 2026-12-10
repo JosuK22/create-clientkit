@@ -104,7 +104,7 @@ export function createChakraAdapter(templatesRoot: string): Adapter {
         dependencies: [
           {
             name: '@chakra-ui/react',
-            version: '3.37.0',
+            version: '3.38.0',
             kind: 'prod',
             owner: OWNER,
             reason: 'the component library itself; its components ship in the bundle',

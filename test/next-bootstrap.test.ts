@@ -330,7 +330,7 @@ describe('Next + Bootstrap composes with no special case', () => {
       devDependencies: Record<string, string>;
     };
     // Its CSS is imported by application source and ships in the bundle.
-    expect(pkg.dependencies['bootstrap']).toBe('5.3.8');
+    expect(pkg.dependencies['bootstrap']).toBe('5.3.9');
     expect(pkg.devDependencies['bootstrap']).toBeUndefined();
     // And the framework's own three are untouched.
     expect(Object.keys(pkg.dependencies).sort()).toEqual([

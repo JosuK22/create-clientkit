@@ -43,7 +43,7 @@ describe('registry discovery', () => {
   it('exposes a validated manifest', () => {
     const manifest = registry.get('astro-tailwind');
     expect(manifest.framework).toBe('astro');
-    expect(manifest.frameworkVersion).toBe('7.3.2');
+    expect(manifest.frameworkVersion).toBe('7.3.8');
     expect(manifest.supportedModes).toEqual(['coming-soon', 'full']);
     expect(manifest.availableFeatures).toEqual([]);
     expect(manifest.postSteps).toEqual(['install', 'git-init']);
@@ -151,11 +151,11 @@ describe('planning astro-tailwind', () => {
 
     expect(parsed.private).toBe(true);
     expect(parsed.license).toBe('UNLICENSED');
-    expect(parsed.dependencies.astro).toBe('7.3.2');
-    expect(parsed.devDependencies.tailwindcss).toBe('4.3.3');
-    expect(parsed.devDependencies['@tailwindcss/vite']).toBe('4.3.3');
+    expect(parsed.dependencies.astro).toBe('7.3.8');
+    expect(parsed.devDependencies.tailwindcss).toBe('4.3.5');
+    expect(parsed.devDependencies['@tailwindcss/vite']).toBe('4.3.5');
     expect(parsed.devDependencies.typescript).toBe('5.9.3');
-    expect(parsed.devDependencies['@astrojs/check']).toBe('0.9.10');
+    expect(parsed.devDependencies['@astrojs/check']).toBe('0.9.12');
     expect(parsed.scripts.check).toBe('astro check');
 
     // Exact pins only - no ranges anywhere in the generated manifest.

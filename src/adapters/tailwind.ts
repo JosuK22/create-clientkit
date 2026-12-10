@@ -178,7 +178,7 @@ export function createTailwindAdapter(templatesRoot: string): Adapter {
         dependencies: [
           {
             name: 'tailwindcss',
-            version: '4.3.3',
+            version: '4.3.5',
             kind: 'dev',
             owner: OWNER,
             reason: 'the styling system',
@@ -193,14 +193,14 @@ export function createTailwindAdapter(templatesRoot: string): Adapter {
           vite
             ? {
                 name: '@tailwindcss/vite',
-                version: '4.3.3',
+                version: '4.3.5',
                 kind: 'dev' as const,
                 owner: OWNER,
                 reason: 'the v4 build plugin, registered in the build configuration',
               }
             : {
                 name: '@tailwindcss/postcss',
-                version: '4.3.3',
+                version: '4.3.5',
                 kind: 'dev' as const,
                 owner: OWNER,
                 reason: 'the v4 build plugin, registered in the PostCSS configuration',
